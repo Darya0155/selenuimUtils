@@ -1,0 +1,9 @@
+step,action,locatorType,locator,value,enabled
+Open sign-in page,open,,,https://saanjh.punjabpolice.gov.in/login,true
+Enter username,type,css,input.login-input[type='tel'],"",true
+Enter CAPTCHA manually,pause,,,"Enter the CAPTCHA shown in Chrome, then press ENTER here to continue.",true
+Click Login,click,css,button.login-btn,,true
+Confirm login,pause,,,"Confirm that login succeeded in Chrome. Press ENTER to continue to the tenant form.",true
+Open tenant form,open,,,https://saanjh.punjabpolice.gov.in/quick/tenant,true
+Choose property district,selectByValue,id,district,25903,true
+Wait for property police-station list,waitEnabled,id,policeStation,,true
